@@ -1,0 +1,3 @@
+Welcome to the nikkybot wiki!
+
+This is a test/placeholder page.  Not much to see at the moment.…
