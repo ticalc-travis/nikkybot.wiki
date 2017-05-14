@@ -1,6 +1,8 @@
-Last updated 2017-05-13
+The following personalities are currently available with “nikkybot” on EFNet.
 
-This is a list of personalities currently available on “nikkybot” in EFNet.
+Highlight NikkyBot and say “mimic <personality> <message>” to “talk” to that personality.
+
+Talk to tev on EFNet to request a new personality based on someone.
 
 - ashbad
 - avgn
@@ -9,7 +11,8 @@ This is a list of personalities currently available on “nikkybot” in EFNet.
 - brandonw
 - calcmeister
 - calebh
-- chronomex _(aliases: exmic, duncans, cmx)_
+- calebj
+- chronomex _(aliases: cmx)_
 - comic _(aliases: comicsans, comicidiot)_
 - cricketb
 - cvsoft _(aliases: cvsoftd)_
@@ -31,6 +34,7 @@ This is a list of personalities currently available on “nikkybot” in EFNet.
 - kevino
 - kinfinity _(aliases: kinginfinity)_
 - little
+- mateoc
 - merth
 - michael23b
 - michaelv
@@ -49,4 +53,6 @@ This is a list of personalities currently available on “nikkybot” in EFNet.
 - solarsoftware
 - tari
 - tev
+- thelastmillennial
+- theprogrammingcube
 
