@@ -1,5 +1,7 @@
 Last updated 2017-05-13
 
+This is a list of personalities currently available on “nikkybot” in EFNet.
+
 - ashbad
 - avgn
 - battlesquid
