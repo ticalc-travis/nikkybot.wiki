@@ -6,21 +6,21 @@ Talk to tev on EFNet to request a new personality based on someone.
 
 - ashbad
 - avgn
-- battlesquid
+- battlesquid _(aliases: squid)_
 - bb010g
 - brandonw
 - calcmeister
 - calebh
 - calebj
-- chronomex _(aliases: cmx)_
-- comic _(aliases: comicsans, comicidiot)_
+- chronomex _(aliases: cmx, duncans, exmic, xmc)_
+- comic _(aliases: comicidiot, comicsans)_
 - cricketb
-- cvsoft _(aliases: cvsoftd)_
+- cvsoft _(aliases: cvsoftd, cvsoftl)_
 - debrouxl
 - eeems
 - eightx84
 - ej
-- ephraimb
+- ephraimb _(aliases: ephraim)_
 - geekboy
 - glk
 - iphoenix
@@ -28,19 +28,19 @@ Talk to tev on EFNet to request a new personality based on someone.
 - jacobkuschel
 - joeyoung
 - jonbush
-- jonimus
+- jonimus _(aliases: jonimusp, thestorm)_
 - juju
-- kerm
-- kevino
+- kerm _(aliases: kermm, kermmartian, kermphd)_
+- kevino _(aliases: djo, djomni, djomnimaga, xlibman)_
 - kinfinity _(aliases: kinginfinity)_
 - little
 - mateoc
-- merth
+- merth _(aliases: merthsoft, shaun)_
 - michael23b
 - michaelv
-- netham45
+- netham45 _(aliases: netham)_
 - nik _(aliases: chessy)_
-- nikky
+- nikky _(aliases: nikkybot)_
 - oldmud0
 - pieman
 - pt
