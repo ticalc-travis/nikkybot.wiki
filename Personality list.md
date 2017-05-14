@@ -1,6 +1,6 @@
 The following personalities are currently available with “nikkybot” on EFNet.
 
-Highlight NikkyBot and say “mimic <personality> <message>” to “talk” to that personality.
+Highlight NikkyBot and say “mimic \<personality\> \<message\>” to “talk” to that personality.
 
 Talk to tev on EFNet to request a new personality based on someone.
 
