@@ -1,0 +1,50 @@
+Last updated 2017-05-13
+
+- ashbad
+- avgn
+- battlesquid
+- bb010g
+- brandonw
+- calcmeister
+- calebh
+- chronomex _(aliases: exmic, duncans, cmx)_
+- comic _(aliases: comicsans, comicidiot)_
+- cricketb
+- cvsoft _(aliases: cvsoftd)_
+- debrouxl
+- eeems
+- eightx84
+- ej
+- ephraimb
+- geekboy
+- glk
+- iphoenix
+- ivoah
+- jacobkuschel
+- joeyoung
+- jonbush
+- jonimus
+- juju
+- kerm
+- kevino
+- kinfinity _(aliases: kinginfinity)_
+- little
+- merth
+- michael23b
+- michaelv
+- netham45
+- nik _(aliases: chessy)_
+- nikky
+- oldmud0
+- pieman
+- pt
+- randomist
+- redstone
+- richardnixon _(aliases: nixon)_
+- seegreatness
+- sircmpwn
+- sirlewk
+- solarsoftware
+- tari
+- tev
+
