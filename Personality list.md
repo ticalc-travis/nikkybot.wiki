@@ -8,6 +8,7 @@ Talk to tev on EFNet to request a new personality based on someone.
 - avgn
 - battlesquid _(aliases: squid)_
 - bb010g
+- botboy3000
 - brandonw
 - calcmeister
 - calebh
