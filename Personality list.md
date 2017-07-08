@@ -24,6 +24,7 @@ Talk to tev on EFNet to request a new personality based on someone.
 - ephraimb _(aliases: ephraim)_
 - geekboy
 - glk
+- hooloovoo
 - iphoenix
 - ivoah
 - jacobkuschel
