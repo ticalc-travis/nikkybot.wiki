@@ -55,6 +55,7 @@ Talk to tev on EFNet to request a new personality based on someone.
 - solarsoftware
 - tari
 - tev
+- thegeekyscientist
 - thelastmillennial
 - theprogrammingcube
 
