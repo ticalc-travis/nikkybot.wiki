@@ -36,7 +36,7 @@ Talk to tev on EFNet to request a new personality based on someone.
 - kevino _(aliases: djo, djomni, djomnimaga, xlibman)_
 - kinfinity _(aliases: kinginfinity)_
 - little
-- mateoc
+- mateoc _(aliases: mateoconlechuga)_
 - merth _(aliases: merthsoft, shaun)_
 - michael23b
 - michaelv
