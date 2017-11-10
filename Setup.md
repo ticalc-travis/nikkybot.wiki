@@ -66,7 +66,7 @@ Get the NikkyBot files:
 
     $ cd nikkybot
 
-Start a Python shell (e.g. ‘python’ or ‘ipython’ commands) and try the following lines:
+Start a Python shell (e.g. “python” or “ipython” commands) and try the following lines:
 
     import nikkyai
     n = nikkyai.NikkyAI(debug=False)
