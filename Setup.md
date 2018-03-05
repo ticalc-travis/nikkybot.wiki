@@ -18,7 +18,9 @@ These steps are assumed to be performed from a user account named “nikkybot”
 
 # Installing NikkyBot dependencies
 
-    $ sudo apt-get install -y postgresql-9.5 python-psycopg2 python-twisted
+    $ sudo apt-get install -y postgresql-9.5 python-psycopg2 python-twisted pastebinit
+
+(PostgreSQL, Python 2, Twisted, and Psycopg2 are absolute requirements. Pastebinit is needed for the “botchat” feature to work.)
 
 # Setting up PostgreSQL
 
@@ -56,7 +58,7 @@ Test DB access for “markovmix” role as above:
 
     $ psql markovmix markovmix
 
-# Prepare NikkyBot
+# Preparing NikkyBot
 
 Get the NikkyBot files:
 
@@ -109,6 +111,79 @@ On each run of train.py, the input will be processed and added to the personalit
 
     ./train.py nikky -r < train.txt
 
-{{{ TODO: Cover populating Markov data, configuring IRC bot, connecting to IRC, etc. }}}
+# Configuring and starting the bot
 
-More to come hopefully some day.…
+When running the bot, the PATH environment variable should include the directory where the NikkyBot Python files and executables are so that the bot can find them when it needs to execute certain functions that launch in an external process (such as the “bot chat” function). Otherwise, these functions will fail when called.
+
+The “start\_nikkybot.py” script is run to start the bot. It should only be launched with appropriate arguments specifying the IRC configuration. (Although options have default values, many are intended as examples only and should not actually be used unless the argument-parsing code in “start\_nikkybot.py” itself is modified to provide suitable defaults.)
+
+“start\_nikkybot.py” *should* be called with the following options specified:
+
+    -s [SERVER [SERVER ...]], --servers [SERVER [SERVER ...]]
+                          A list of IRC servers to connect to in host:port
+                          format (example: myserver.net:6667)
+
+    --real-name REAL_NAME
+                          "Real name" to provide to IRC server
+
+    -n [NICK [NICK ...]], --nicks [NICK [NICK ...]]
+                          List of nicks to use, in descending order of
+                          preference
+
+    -c [CHANNEL [CHANNEL ...]], --channels [CHANNEL [CHANNEL ...]]
+                          List of channels to join, including initial
+                          character such as “#” (the channel names may need
+                          to be escaped from the shell)
+
+    --client-version CLIENT_VERSION
+                          Client version response to give to CTCP VERSION
+                          requests
+
+    --admin-hostmasks [ADMIN_HOSTMASK [ADMIN_HOSTMASK ...]]
+                          Trusted hostmasks to accept special admin commands
+                          from
+
+The following options can be specified if desired (the defaults for these are generally reasonable to use):
+
+    --max-line-length MAX_LINE_LENGTH
+                          Maximum characters to send per line in messages
+
+    --min-send-time MIN_SEND_TIME
+                          Minimum allowed time in seconds between message
+                          lines sent
+
+    --nick-retry-wait NICK_RETRY_WAIT
+                          Seconds to wait before trying to reclain preferred
+                          nick
+
+    --initial-reply-delay INITIAL_REPLY_DELAY
+                          Seconds to wait before first line sent
+
+    --simulated-typing-speed SIMULATED_TYPING_SPEED
+                          Seconds per character to delay message (simulated
+                          typing delay)
+
+    --direct-response-time DIRECT_RESPONSE_TIME
+                          Seconds to search for responses to highlight
+                          messages
+
+    --random-response-time RANDOM_RESPONSE_TIME
+                          Seconds to search for responses to non-highlight
+                          messages
+
+    --state-cleanup-interval STATE_CLEANUP_INTERVAL
+                          Seconds to do AI state housekeeping/cleanup
+
+    --channel-check-interval CHANNEL_CHECK_INTERVAL
+                          Seconds to check joined channels and rejoin if
+                          necessary
+
+    --max-user-threads MAX_USER_THREADS
+                          Maximum threads invoked from untrusted commands
+                          to run simultaneously
+
+Upon starting the script with the necessary parameters, the bot will connect to IRC using the given parameters, automatically reconnecting as necessary if the connection fails. To shut NikkyBot down, use Control+C (if run in a terminal) or send SIGINT to the Python process running it.
+
+Example:
+
+    PATH=/path/to/nikkybot:$PATH /path/to/nikkybot/start_nikkybot.py -s my.irc.server:6667 my.alt.server:6667 --real-name "Some name for the bot" -n primarynick altnick altnick2 -c "#somechannel" "#anotherchannel" --client-version "Nikkybot blah blah" --admin-hostmasks "botoperator@some.domain.or.ip"
