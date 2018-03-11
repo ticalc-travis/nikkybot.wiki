@@ -28,6 +28,7 @@ Talk to tev on EFNet to request a new personality based on someone.
 - iphoenix
 - ivoah
 - jacobkuschel
+- jcgter777
 - joeyoung
 - jonbush
 - jonimus _(aliases: jonimusp, thestorm)_
