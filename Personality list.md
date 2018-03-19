@@ -4,6 +4,7 @@ Highlight NikkyBot and say “mimic \<personality\> \<message\>” to “talk”
 
 Talk to tev on EFNet to request a new personality based on someone.
 
+- adriweb
 - ashbad
 - avgn
 - battlesquid _(aliases: squid)_
