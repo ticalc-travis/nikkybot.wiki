@@ -1,3 +1,4 @@
-Welcome to the nikkybot wiki!
+# Miscellaneous NikkyBot info
 
-This is a test/placeholder page.  Not much to see at the moment.…
+* [Personality list](Personality_list.md)
+* [Setup guide](Setup.md)
