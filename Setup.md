@@ -48,15 +48,11 @@ Update Postgres with the configuration changes:
 
     $ sudo systemctl reload postgresql.service
 
-Test DB access for “nikkybot” system user:
-
-    $ psql markovmix nikkybot
-
-A psql prompt should appear if successful (press Ctrl-D or use the command “\q” to quit psql)
-
-Test DB access for “markovmix” role as above:
+Under the “nikkybot” system user, test DB access for the “markovmix” role:
 
     $ psql markovmix markovmix
+
+A psql prompt should appear if successful (press Ctrl-D or use the command “\q” to quit psql)
 
 # Preparing NikkyBot
 
