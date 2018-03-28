@@ -1,4 +1,4 @@
 # Miscellaneous NikkyBot info
 
-* [Personality list](Personality_list.md)
-* [Setup guide](Setup.md)
+* [Personality list](Personality%20list)
+* [Setup guide](Setup)
