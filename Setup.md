@@ -32,9 +32,9 @@ Create the DB:
 
     $ createdb markovmix
 
-Edit “/etc/postgresql/9.5/main/pg_hba.conf”. On the line after the comment ‘"local" is for Unix domain socket connections only’, replace “peer” at the end with “peer map=default”. This will define a default user map for allowing NikkyBot running under the “nikkybot” system user to connect to the DB as role “markovmix”.
+Edit “/etc/postgresql/9.5/main/pg\_hba.conf”. On the line after the comment ‘"local" is for Unix domain socket connections only’, replace “peer” at the end with “peer map=default”. This will define a default user map for allowing NikkyBot running under the “nikkybot” system user to connect to the DB as role “markovmix”.
 
-Edit “/etc/postgresql/9.5/main/pg_ident.conf”. At the bottom of the file add the line:
+Edit “/etc/postgresql/9.5/main/pg\_ident.conf”. At the bottom of the file add the line:
 
     default nikkybot markovmix
 
@@ -76,11 +76,11 @@ If this test succeeds, this means that DB access is working and the Markov data 
 
 The “train.py” script can be used to train the bot with text it will use to generate its chat output. It takes a personality name and reads lines of text from standard input. Each line of text starts with a “nickname” in angle brackets, followed by the text “spoken” by that nickname. The format is a bit like an online chat log, since the bot was made for IRC.
 
-Each personality is trained separately. The personalities are configured in the “personalitiesrc.py” file. The “personality\_regexes” dictionary in this file defines a regular expression which specifies each personality's nicknames. During training, each input line's speaker nickname will be checked against the nickname regular expression for the personality being trained. If the regular expression matches the speaker nickname, the text on the line will be considered as having been spoken by the person the personality is trying to mimic. The personality will thus be trained on the content of the spoken text so that it can output responses based on it.
+Each personality is trained separately. The personalities are configured in the “personalitiesrc.py” file. The “personality\_regexes” dictionary in this file defines regular expressions which specify each personality's nicknames. During training, each input line's speaker nickname will be checked against the nickname regular expression for the personality being trained. If the regular expression matches the speaker nickname, the text on the line will be considered as having been spoken by the person the personality is trying to mimic. The personality will thus be trained on the content of the spoken text so that it can output responses based on it.
 
 If the speaker nickname does not match the personality's nicknames, it will be processed as contextual data, which may be used to try to find more relevant output responses based on keywords that seem to be contextually similar.
 
-Blank lines, or those otherwise not following the expected “<speaker name> spoken text” format, can be used in the input to contextually separate groups of spoken lines. Contextual data will be kept separate between such separating lines, but the content of the separating lines itself will be ignored. Each group of consecutive lines that are “spoken” by the personality will be trained as a single chunk of speech and will be delimited by either these lines or by lines spoken by nicknames other than the personality's.
+Blank lines, or those otherwise not following the expected “\<speaker name\> spoken text” format, can be used in the input to contextually separate groups of spoken lines. Contextual data will be kept separate between such separating lines, but the content of the separating lines itself will be ignored. Each group of consecutive lines that are “spoken” by the personality will be trained as a single chunk of speech and will be delimited by either these lines or by lines spoken by nicknames other than the personality's.
 
 The primary personality is “nikky”. An example of training input for the “nikky” personality looks like this:
 
@@ -178,4 +178,9 @@ Upon starting the script with the necessary parameters, the bot will connect to 
 
 Example:
 
-    PATH=/path/to/nikkybot:$PATH /path/to/nikkybot/start_nikkybot.py -s my.irc.server:6667 my.alt.server:6667 --real-name "Some name for the bot" -n primarynick altnick altnick2 -c "#somechannel" "#anotherchannel" --client-version "Nikkybot blah blah" --admin-hostmasks 'nickmask!botoperator@some.domain.or.ip'
+    PATH=/path/to/nikkybot:$PATH /path/to/nikkybot/start_nikkybot.py \
+        -s my.irc.server:6667 my.alt.server:6667 --real-name "Some name for the bot" \
+        -n primarynick altnick altnick2 \
+        -c "#somechannel" "#anotherchannel" \
+        --client-version "Nikkybot blah blah" \
+        --admin-hostmasks 'nickmask!botoperator@some.domain.or.ip'
