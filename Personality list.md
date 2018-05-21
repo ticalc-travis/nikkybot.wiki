@@ -7,6 +7,7 @@ Talk to tev on EFNet to request a new personality based on someone.
 - adriweb
 - ashbad
 - avgn
+- barf
 - battlesquid _(aliases: squid)_
 - bb010g
 - botboy3000
@@ -29,7 +30,7 @@ Talk to tev on EFNet to request a new personality based on someone.
 - iphoenix
 - ivoah
 - jacobkuschel
-- jcgter777
+- jcgter777 _(aliases: jcgter)_
 - joeyoung
 - jonbush
 - jonimus _(aliases: jonimusp, thestorm)_
@@ -37,6 +38,7 @@ Talk to tev on EFNet to request a new personality based on someone.
 - kerm _(aliases: kermm, kermmartian, kermphd)_
 - kevino _(aliases: djo, djomni, djomnimaga, xlibman)_
 - kinfinity _(aliases: kinginfinity)_
+- lax18
 - little
 - mateoc _(aliases: mateoconlechuga)_
 - merth _(aliases: merthsoft, shaun)_
@@ -54,6 +56,7 @@ Talk to tev on EFNet to request a new personality based on someone.
 - seegreatness
 - sircmpwn
 - sirlewk
+- sm84ce
 - solarsoftware
 - tari
 - tev
