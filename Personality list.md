@@ -15,7 +15,7 @@ Talk to tev on EFNet to request a new personality based on someone.
 - calcmeister
 - calebh
 - calebj
-- chronomex _(aliases: cmx, duncans, exmic, xmc)_
+- chronomex _(aliases: astrid, cmx, duncans, exmic, xmc)_
 - comic _(aliases: comicidiot, comicsans)_
 - cricketb
 - cvsoft _(aliases: cvsoftd, cvsoftl)_
@@ -35,7 +35,7 @@ Talk to tev on EFNet to request a new personality based on someone.
 - jonbush
 - jonimus _(aliases: jonimusp, thestorm)_
 - juju
-- jwinslow23
+- jwinslow23 _(aliases: jwinslow)_
 - kerm _(aliases: kermm, kermmartian, kermphd)_
 - kevino _(aliases: djo, djomni, djomnimaga, xlibman)_
 - kinfinity _(aliases: kinginfinity)_
