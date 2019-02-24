@@ -42,6 +42,7 @@ Talk to tev on EFNet to request a new personality based on someone.
 - kinfinity _(aliases: kinginfinity)_
 - lax18
 - little
+- logicaljoe
 - mateoc _(aliases: mateoconlechuga)_
 - merth _(aliases: merthsoft, shaun)_
 - michael23b
