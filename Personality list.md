@@ -28,6 +28,7 @@ Talk to tev on EFNet to request a new personality based on someone.
 - geekboy
 - glk
 - hooloovoo
+- iambian
 - iphoenix
 - ivoah
 - jacobkuschel
