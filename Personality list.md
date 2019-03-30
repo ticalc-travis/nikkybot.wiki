@@ -6,7 +6,6 @@ Talk to tev on EFNet to request a new personality based on someone.
 
 - adriweb
 - ashbad
-- avgn
 - barf
 - battlesquid _(aliases: squid)_
 - bb010g
