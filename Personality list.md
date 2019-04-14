@@ -64,6 +64,6 @@ Talk to tev on EFNet to request a new personality based on someone.
 - tari
 - tev
 - thegeekyscientist
-- thelastmillennial
+- thelastmillennial _(aliases: tlm)_
 - theprogrammingcube
 
