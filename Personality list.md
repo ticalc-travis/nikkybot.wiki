@@ -58,6 +58,7 @@ Talk to tev on EFNet to request a new personality based on someone.
 - randomist
 - redstone
 - richardnixon _(aliases: nixon)_
+- rogerwilco _(aliases: rogerwilc)_
 - seegreatness
 - sircmpwn
 - sirlewk
