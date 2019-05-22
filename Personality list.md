@@ -40,6 +40,7 @@ Talk to tev on EFNet to request a new personality based on someone.
 - kerm _(aliases: kermm, kermmartian, kermphd)_
 - kevino _(aliases: djo, djomni, djomnimaga, xlibman)_
 - kinfinity _(aliases: kinginfinity)_
+- kryptonic
 - lax18
 - little
 - logicaljoe
