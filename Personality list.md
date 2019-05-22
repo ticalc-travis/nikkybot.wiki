@@ -32,6 +32,7 @@ Talk to tev on EFNet to request a new personality based on someone.
 - ivoah
 - jacobkuschel
 - jcgter777 _(aliases: jcgter)_
+- jeffitus
 - joeyoung
 - jonbush
 - jonimus _(aliases: jonimusp, thestorm)_
