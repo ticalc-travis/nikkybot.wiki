@@ -45,7 +45,7 @@ Talk to tev on EFNet to request a new personality based on someone.
 - lax18
 - little
 - logicaljoe
-- mateoc _(aliases: mateoconlechuga)_
+- mateoc _(aliases: mateo, mateoconlechuga)_
 - merth _(aliases: merthsoft, shaun)_
 - michael23b
 - michaelv
