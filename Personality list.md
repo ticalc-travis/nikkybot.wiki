@@ -9,6 +9,7 @@ Talk to tev on EFNet to request a new personality based on someone.
 - barf
 - battlesquid _(aliases: squid)_
 - bb010g
+- beck
 - botboy3000
 - brandonw
 - calcmeister
@@ -52,12 +53,14 @@ Talk to tev on EFNet to request a new personality based on someone.
 - netham45 _(aliases: netham)_
 - nik _(aliases: chessy)_
 - nikky _(aliases: nikkybot)_
+- nomkid
 - oldmud0
 - pieman
 - pt
 - randomist
 - redstone
 - richardnixon _(aliases: nixon)_
+- roccolox
 - rogerwilco _(aliases: rogerwilc)_
 - seegreatness
 - sircmpwn
@@ -69,4 +72,5 @@ Talk to tev on EFNet to request a new personality based on someone.
 - thegeekyscientist
 - thelastmillennial _(aliases: tlm)_
 - theprogrammingcube
+- womp
 
