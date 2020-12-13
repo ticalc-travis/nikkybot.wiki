@@ -9,7 +9,7 @@ Talk to tev on EFNet to request a new personality based on someone.
 - barf
 - battlesquid _(aliases: squid)_
 - bb010g
-- beck
+- beck _(aliases: beckadam)_
 - botboy3000
 - brandonw
 - calcmeister
