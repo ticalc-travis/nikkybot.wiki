@@ -1,8 +1,11 @@
-The following personalities are currently available with “nikkybot” on EFNet.
+The following personalities are currently available with “nikkybot”
+on EFNet.
 
-Highlight NikkyBot and say “mimic \<personality\> \<message\>” to “talk” to that personality.
+Highlight NikkyBot and say “mimic \<personality\> \<message\>” to “talk”
+to that personality.
 
-Talk to tev on EFNet to request a new personality based on someone.
+Talk to tev on EFNet (Travis on Cemetech forum) to request a new
+personality based on someone.
 
 - adriweb
 - ashbad
@@ -12,6 +15,7 @@ Talk to tev on EFNet to request a new personality based on someone.
 - beck _(aliases: beckadam)_
 - botboy3000
 - brandonw
+- caesar
 - calcmeister
 - calebh
 - calebj
@@ -25,6 +29,7 @@ Talk to tev on EFNet to request a new personality based on someone.
 - eightx84
 - ej
 - ephraimb _(aliases: ephraim)_
+- fghsgh
 - geekboy
 - glk
 - hooloovoo
@@ -51,7 +56,7 @@ Talk to tev on EFNet to request a new personality based on someone.
 - michael23b
 - michaelv
 - netham45 _(aliases: netham)_
-- nik _(aliases: chessy)_
+- nik _(aliases: chessy, thenik)_
 - nikky _(aliases: nikkybot)_
 - nomkid
 - oldmud0
