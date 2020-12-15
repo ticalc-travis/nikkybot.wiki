@@ -1,11 +1,8 @@
-The following personalities are currently available with “nikkybot”
-on EFNet.
+The following personalities are currently available with “nikkybot” on EFNet.
 
-Highlight NikkyBot and say “mimic \<personality\> \<message\>” to “talk”
-to that personality.
+Highlight NikkyBot and say “mimic \<personality\> \<message\>” to “talk” to that personality.
 
-Talk to tev on EFNet (Travis on Cemetech forum) to request a new
-personality based on someone.
+Talk to tev on EFNet (Travis on Cemetech forum) to request a new personality based on someone.
 
 - adriweb
 - ashbad
@@ -50,7 +47,7 @@ personality based on someone.
 - kryptonic
 - lax18
 - little
-- logicaljoe
+- logical _(aliases: logicaljoe)_
 - mateoc _(aliases: mateo, mateoconlechuga)_
 - merth _(aliases: merthsoft, shaun)_
 - michael23b
