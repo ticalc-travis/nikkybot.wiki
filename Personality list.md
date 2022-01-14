@@ -16,7 +16,8 @@ Talk to tev on EFNet (Travis on Cemetech forum) to request a new personality bas
 - calcmeister
 - calebh
 - calebj
-- chronomex _(aliases: astrid, cmx, duncans, exmic, xmc)_
+- chronomex _(aliases: astrid, astrinaut, cmx, duncans, exmic, xmc)_
+- clevor
 - comic _(aliases: comicidiot, comicsans)_
 - commandblockguy _(aliases: commandz)_
 - cricketb
