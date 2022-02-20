@@ -77,5 +77,6 @@ Talk to tev on EFNet (Travis on Cemetech forum) to request a new personality bas
 - theprogrammingcube
 - timmy _(aliases: timmyturner, timmyturner62)_
 - tinyhacker
+- wavejumper3
 - womp
 
