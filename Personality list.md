@@ -27,6 +27,7 @@ Talk to tev on EFNet (Travis on Cemetech forum) to request a new personality bas
 - eightx84
 - ej
 - ephraimb _(aliases: ephraim)_
+- epsilon5
 - fghsgh
 - geekboy
 - glk
