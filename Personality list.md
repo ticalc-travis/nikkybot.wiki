@@ -45,15 +45,18 @@ Talk to tev on EFNet (Travis on Cemetech forum) to request a new personality bas
 - jwinslow23 _(aliases: jwin, jwinslow)_
 - kerm _(aliases: kermm, kermmartian, kermphd)_
 - kevino _(aliases: djo, djomni, djomnimaga, xlibman)_
+- kg583
 - kinfinity _(aliases: kinginfinity)_
 - kryptonic
 - lax18
+- lifeemu
 - little
 - logical _(aliases: logicaljoe)_
 - mateoc _(aliases: mateo, mateoconlechuga)_
 - merth _(aliases: merthsoft, shaun)_
 - michael23b
 - michaelv
+- nato
 - netham45 _(aliases: netham)_
 - nik _(aliases: chessy, thenik)_
 - nikky _(aliases: nikkybot)_
