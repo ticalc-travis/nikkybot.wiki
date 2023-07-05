@@ -1,6 +1,6 @@
 # Introduction
 
-This is a rough set of notes of the steps needed to get NikkyBot set up and running on a GNU/Linux distro. This set of instructions was developed from a default installation of Ubuntu 16.04.2 in VirtualBox. Adjustments may be needed for other distros. This documentation assumes familiarity with *nix shell usage.
+This is a rough set of notes of the steps needed to get NikkyBot set up and running on a GNU/Linux distro. This set of instructions was developed from a default installation of a Debian-based distribution. Adjustments may be needed for other distros. This documentation assumes familiarity with *nix shell usage.
 
 # System setup
 
@@ -14,9 +14,9 @@ These steps are assumed to be performed from a user account named “nikkybot”
 
 ## Installing NikkyBot dependencies
 
-    $ sudo apt-get install -y postgresql-9.5 python-psycopg2 python-twisted pastebinit
+    $ sudo apt-get install -y postgresql-9.5 python3-psycopg2 python3-twisted pastebinit
 
-(PostgreSQL, Python 2, Twisted, and Psycopg2 are absolute requirements. Pastebinit is needed for the “botchat” feature to work.)
+(PostgreSQL, Python 3, Twisted, and Psycopg2 are absolute requirements. Pastebinit is needed for the “botchat” feature to work.)
 
 ## Setting up PostgreSQL
 
@@ -60,7 +60,7 @@ Get the NikkyBot files:
 
     $ cd nikkybot
 
-Start a Python shell (e.g. “python” or “ipython” commands) and try the following lines:
+Start a Python shell (e.g. “python3” or “ipython3” commands) and try the following lines:
 
     import nikkyai
     n = nikkyai.NikkyAI(debug=False)
