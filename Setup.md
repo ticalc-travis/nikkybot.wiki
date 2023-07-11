@@ -14,7 +14,7 @@ These steps are assumed to be performed from a user account named “nikkybot”
 
 ## Installing NikkyBot dependencies
 
-    $ sudo apt-get install -y postgresql-9.5 python3-psycopg2 python3-twisted pastebinit
+    $ sudo apt-get install -y postgresql python3-psycopg2 python3-twisted pastebinit
 
 (PostgreSQL, Python 3, Twisted, and Psycopg2 are absolute requirements. Pastebinit is needed for the “botchat” feature to work.)
 
@@ -26,19 +26,23 @@ The “nikkybot” role will be used to manage the DB as a normal system user:
 
 The “markovmix” role will be used by NikkyBot itself to access the DB:
 
-    $ createuser markovmix
+    $ sudo -u postgres createuser markovmix
 
 Create the DB:
 
-    $ createdb markovmix
+    $ sudo -u postgres createdb markovmix
 
-Edit “/etc/postgresql/9.5/main/pg\_hba.conf”. On the line after the comment ‘"local" is for Unix domain socket connections only’, replace “peer” at the end with “peer map=default”. This will define a default user map for allowing NikkyBot running under the “nikkybot” system user to connect to the DB as role “markovmix”.
+Edit “/etc/postgresql/*/main/pg\_hba.conf” (replace “*” with the version of PostgreSQL you're using). On the line after the comment ‘"local" is for Unix domain socket connections only’, replace “peer” at the end with “peer map=default”. This will define a default user map for allowing NikkyBot running under the “nikkybot” system user to connect to the DB as role “markovmix”.
 
-Edit “/etc/postgresql/9.5/main/pg\_ident.conf”. At the bottom of the file add the line:
+Edit “/etc/postgresql/*/main/pg\_ident.conf”. At the bottom of the file add the line:
 
     default nikkybot markovmix
 
 to set up the user map.
+
+To make it easier to administer the database from your own user login account, you can also grant yourself permission to the database:
+
+    default <your_login_name> markovmix
 
 Update Postgres with the configuration changes:
 
