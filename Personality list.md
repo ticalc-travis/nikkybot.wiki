@@ -13,6 +13,7 @@ Talk to tev on EFNet (Travis on Cemetech forum) to request a new personality bas
 - clevor _(aliases: imclevor)_
 - comic _(aliases: comicidiot, comicsans)_
 - commandblockguy _(aliases: commandz)_
+- commentednewline
 - cvsoft _(aliases: cvsoftd, cvsoftl)_
 - eeems
 - ej
@@ -20,6 +21,7 @@ Talk to tev on EFNet (Travis on Cemetech forum) to request a new personality bas
 - epsilon5
 - fghsgh
 - glk
+- hooloovoo
 - iambian
 - iphoenix
 - kerm _(aliases: kermm, kermmartian, kermphd)_
