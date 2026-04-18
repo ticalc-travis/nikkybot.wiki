@@ -5,13 +5,12 @@ Highlight NikkyBot and say “mimic \<personality\> \<message\>” to “talk”
 Talk to tev on EFNet (Travis on Cemetech forum) to request a new personality based on someone.
 
 - adriweb
-- barf
 - beck _(aliases: beckadam)_
 - brandonw
 - caesar
 - calebh
 - chronomex _(aliases: astrid, astrinaut, cmx, duncans, exmic, xmc)_
-- clevor
+- clevor _(aliases: imclevor)_
 - comic _(aliases: comicidiot, comicsans)_
 - commandblockguy _(aliases: commandz)_
 - cvsoft _(aliases: cvsoftd, cvsoftl)_
@@ -38,11 +37,13 @@ Talk to tev on EFNet (Travis on Cemetech forum) to request a new personality bas
 - nomkid
 - pieman
 - roccolox
+- sumde
 - tari
 - tev
 - thelastmillennial _(aliases: tlm)_
 - timmy _(aliases: timmyturner, timmyturner62)_
 - tinyhacker
+- voblit
 - wavejumper3
 - womp
 
