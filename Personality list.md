@@ -43,6 +43,7 @@ Talk to tev on EFNet (Travis on Cemetech forum) to request a new personality bas
 - tari
 - tev
 - thelastmillennial _(aliases: tlm)_
+- tikid
 - timmy _(aliases: timmyturner, timmyturner62)_
 - tinyhacker
 - voblit
