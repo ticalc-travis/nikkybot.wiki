@@ -38,7 +38,9 @@ Talk to tev on EFNet (Travis on Cemetech forum) to request a new personality bas
 - nikky _(aliases: nikkybot)_
 - nomkid
 - pieman
+- qrkadem
 - roccolox
+- stephenm
 - sumde
 - tari
 - tev
