@@ -48,7 +48,7 @@ Talk to tev on EFNet (Travis on Cemetech forum) to request a new personality bas
 - tikid
 - timmy _(aliases: timmyturner, timmyturner62)_
 - tinyhacker
-- voblit _(aliases: ldc2conf)_
+- voblit _(aliases: ldc2conf, py2ez80)_
 - wavejumper3
 - womp
 
